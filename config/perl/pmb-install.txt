@@ -13,7 +13,7 @@ Cwd~3.75
 Data::Dumper~2.193
 Digest::SHA~6.04
 Exporter::Lite~0.09
-File::Path~2.20
+File::Path~2.21
 File::Temp~0.2312
 Filter::Util::Call~1.66
 IO::AIO~4.81
@@ -33,9 +33,9 @@ Proc::FastSpawn~1.2
 Scalar::Util~1.71
 Socket~2.043
 Term::ANSIColor~5.01
+Test::Builder~1.302226
 Test::Class~0.52
 Test::Differences~0.73
-Test::More~1.302226
 Text::Diff~1.46
 Time::HiRes~1.9764
 Time::Local~1.35
